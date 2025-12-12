@@ -1,0 +1,14 @@
+com\example\abhihsek\ui\MainLayout.class
+com\example\abhihsek\service\InsuranceService.class
+com\example\abhihsek\entity\Policy.class
+com\example\abhihsek\ui\LoginView.class
+com\example\abhihsek\repository\UserRepository.class
+com\example\abhihsek\AbhihsekApplication.class
+com\example\abhihsek\repository\ClaimRepository.class
+com\example\abhihsek\repository\PolicyRepository.class
+com\example\abhihsek\config\DataInitializer.class
+com\example\abhihsek\ui\DashboardView.class
+com\example\abhihsek\entity\User.class
+com\example\abhihsek\ui\CustomerView.class
+com\example\abhihsek\ui\ClaimView.class
+com\example\abhihsek\entity\Claim.class

@@ -1,0 +1,17 @@
+{
+  "frontendFolder": "C:/Users/91797/OneDrive/Desktop/Antigravity/abhihsek/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/91797/OneDrive/Desktop/Antigravity/abhihsek/frontend/generated/jar-resources",
+  "staticOutput": "C:/Users/91797/OneDrive/Desktop/Antigravity/abhihsek/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\Users\\91797\\OneDrive\\Desktop\\Antigravity\\abhihsek\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\Users\\91797\\OneDrive\\Desktop\\Antigravity\\abhihsek\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/Users/91797/OneDrive/Desktop/Antigravity/abhihsek/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/Users/91797/OneDrive/Desktop/Antigravity/abhihsek/target/dev-bundle/config",
+  "jarResourcesFolder": "C:/Users/91797/OneDrive/Desktop/Antigravity/abhihsek/frontend/generated/jar-resources",
+  "themeName": "",
+  "clientServiceWorkerSource": "C:\\Users\\91797\\OneDrive\\Desktop\\Antigravity\\abhihsek\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}

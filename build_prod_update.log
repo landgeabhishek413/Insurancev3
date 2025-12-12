@@ -1,0 +1,33 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.example:abhihsek >------------------------
+[INFO] Building abhihsek 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.4.0:clean (default-clean) @ abhihsek ---
+[INFO] Deleting C:\Users\91797\OneDrive\Desktop\Antigravity\abhihsek\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ abhihsek ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ abhihsek ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 14 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- vaadin:24.3.0:prepare-frontend (default) @ abhihsek ---
+[WARNING] The <productionMode>true</productionMode> Maven parameter no longer has any effect and can be removed. Production mode is automatically enabled when you run the build-frontend target.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.989 s
+[INFO] Finished at: 2025-12-12T11:44:38+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal com.vaadin:vaadin-maven-plugin:24.3.0:prepare-frontend (default) on project abhihsek: Failed to clean generated folder C:\Users\91797\OneDrive\Desktop\Antigravity\abhihsek\frontend\generated: 1 exception(s): [org.apache.commons.io.IOIndexedException: IOException #0: Cannot delete file: C:\Users\91797\OneDrive\Desktop\Antigravity\abhihsek\frontend\generated\flow]: C:\Users\91797\OneDrive\Desktop\Antigravity\abhihsek\frontend\generated\flow\chunks -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
